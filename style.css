@@ -1,0 +1,334 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header,
+.hero,
+.community,
+.work,
+.reviews {
+    max-width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #fff;
+}
+.header {
+    height: 95px;
+    display: flex;
+    align-items: center;
+    padding: 0 65px;
+}
+.header-title{
+    width: 190px;
+}
+
+.header-subtitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #17203d;
+    position: relative;
+}
+
+.header-subtitle {
+    padding-left: 10px;
+}
+
+.header-list {
+    list-style: none;
+    display: flex;
+    gap: 27px;
+    align-items: center;
+    margin-left: 10px;
+}
+.header-lists {
+    list-style: none;
+}
+.link {
+    text-decoration: none;
+    color: #55586a;
+    font-size: 10px;
+    position: relative;
+    padding: 15px 5px;
+}
+.header-btn {
+    margin-left: auto;
+    border: none;
+    background: #2d73f5;
+    color: white;
+    width: 97px;
+    height: 34px;
+    border-radius: 3px;
+    font-size: 10px;
+    cursor: pointer;
+}
+.hero {
+    height: 440px;
+    display: flex;
+    padding: 55px 65px 0;
+    position: relative;
+    overflow: hidden;
+}
+.hero-text {
+    width: 48%;
+    padding-top: 65px;
+    z-index: 2;
+}
+.hero-subtitle{
+    color: #4384ff;
+    font-size: 10px;
+    letter-spacing: .3px;
+    margin-bottom: 12px;
+}
+.hero-title {
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    line-height: 1.15;
+    color: #171b3a;
+}
+
+.hero-title span {
+    color: #3177ff;
+}
+.hero-buttons{
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.btn {
+    border: none;
+    background: #2d73f5;
+    color: white;
+    width: 97px;
+    height: 34px;
+    border-radius: 3px;
+    font-size: 10px;
+}
+
+.play-btn {
+    width: 32px;
+    height: 32px;
+    background: white;
+    border-radius: 50px;
+    color: #4376d3;
+}
+
+.hero-subtitle2 {
+    font-size: 11px;
+    color: #77798a;
+    margin-left: 8px;
+}
+
+
+.hero-image {
+    width: 52%;
+    height: 380px;
+    position: relative;
+}
+.hero-img {
+    position: absolute;
+    width: 330px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center top;
+    right: 15px;
+    bottom: 0;
+    z-index: 2;
+}
+
+
+.community {
+    height: 315px;
+    display: flex;
+    padding: 50px 65px;
+    position: relative;
+}
+
+.community-text{
+    width: 42%;
+    padding-top: 10px;
+}
+.community-subtitle{
+    color: #4384ff;
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+.community-title {
+    font-size: 20px;
+    line-height: 1.25;
+    margin-bottom: 17px;
+}
+.description{
+    color: #747686;
+    font-size: 10px;
+    line-height: 1.55;
+    width: 250px;
+}
+.community-btn {
+    margin-top: 20px;
+    width: 100px;
+    height: 34px;
+    border: none;
+    background: #2d73f5;
+    color: white;
+    font-size: 10px;
+    border-radius: 3px;
+}
+.community-image{
+    width: 58%;
+    position: relative;
+}
+.video-card img {
+    width: 500px;
+    height: 290px;
+}
+.work{
+    height: 280px;
+    padding: 25px 65px 40px;
+}
+.container-title {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    font-size: 19px;
+    margin-bottom: 35px;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+}
+.card,
+.card2,
+.card3{
+    width: 32%;
+    height: 174px;
+    border: 1px solid #eeeeee;
+    border-radius: 5px;
+    text-align: center;
+    padding: 14px 18px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .02);
+}
+.card-title,
+.card-title2,
+.card-title3{
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+.card-subtitle,
+.card-subtitle2,
+.card-subtitle3 {
+    color: #77798a;
+    font-size: 9px;
+    line-height: 1.5;
+}
+.reviews {
+    min-height: 610px;
+    padding: 45px 85px 80px;
+}
+.review-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.title-box {
+    position: relative;
+    padding-left: 48px;
+}
+.reviews-title{
+    font-size: 18px;
+    font-weight: 600;
+}
+.cards2 {
+    display: flex;
+    gap: 17px;
+    margin-top: 45px;
+}
+.card4,
+.card5{
+    width: 50%;
+    height: 204px;
+    background: white;
+    border: 1px solid #eeeeee;
+    border-radius: 5px;
+    padding: 27px 46px;
+    position: relative;
+}
+.text,
+.text2{
+    font-size: 10px;
+    color: #626575;
+    line-height: 1.55;
+    margin-top: 20px;
+}
+.user,
+.user2{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.user-img,
+.user2-img{
+    width: 57px;
+    height: 57px;
+    border-radius: 50%;
+}
+.user-info-title,
+.user-info2-title{
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+.user-info-subtitle,
+.user-info2-subtitle{
+    font-size: 9px;
+    color: #606375;
+}
+.newsletter{
+    height: 213px;
+    margin-top: 80px;
+    border-radius: 5px;
+    background: white;border: 1px solid #f0f0f0;
+    text-align: center;
+    padding-top: 43px;
+    position: relative;
+    overflow: hidden;
+}
+.newsletter-title{
+    font-size: 18px;
+    position: relative;
+    z-index: 2;
+}
+.newsletter-subtitle{
+    color: #666979;
+    font-size: 10px;
+    margin-top: 13px;
+    position: relative;
+    z-index: 2;
+}
+.email-box{
+    width: 310px;
+    height: 32px;
+    margin: 20px auto 0;
+    display: flex;
+    position: relative;
+    z-index: 3;
+}
+
+.email-box-input{
+    flex: 1;
+    border: 1px solid #e5eaf3;
+    outline: none;
+    padding: 0 17px;
+    font-size: 9px;
+    color: #555;
+}
+.email-box-btn{
+    width: 72px;
+    border: none;
+    background: #2d73f5;
+    color: white;
+    font-size: 9px;
+    border-radius: 3px;
+}
